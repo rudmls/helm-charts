@@ -1,12 +1,12 @@
 name: Validate Charts
 
 on:
-  pull_request:
-    branches:
+  push:
+    branches-ignore:
       - main
 
 concurrency:
-  group: validate-${{ github.event.pull_request.number }}
+  group: validate-${{ github.ref }}
   cancel-in-progress: true
 
 permissions:
@@ -15,6 +15,7 @@ permissions:
 jobs:
   validate:
     name: Validate Helm Charts
+    if: github.event.deleted == false
     runs-on: ubuntu-latest
 
     steps:
