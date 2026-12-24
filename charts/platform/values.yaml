@@ -22,3 +22,6 @@ postgresDatabases: []
 configMaps: []
 referenceGrants: []
 clusterRoleBindings: []
+
+scaledObjects: []
+interceptorRoutes: []
