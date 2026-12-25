@@ -25,3 +25,4 @@ clusterRoleBindings: []
 
 scaledObjects: []
 interceptorRoutes: []
+verticalPodAutoscalers: []
